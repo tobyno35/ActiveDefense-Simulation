@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+logs/*.log
+logs/threat_summary.txt
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Desktop Reports
+Threat-Intel-Reports/
